@@ -1,0 +1,36 @@
+# Tableau de suivi client
+
+Page de suivi d'avancement à partager avec un client : planning par sprint, étape en cours, travaux, validations, livrables et dossiers (comptes rendus, palettes, liens).
+
+Une seule page statique, sans back-end. Elle est servie par GitHub Pages.
+
+## Mettre à jour le contenu
+
+Tout le contenu est dans `data.json`. La page le charge à chaque ouverture.
+
+1. Ouvrir `data.json` sur GitHub, cliquer sur le crayon.
+2. Modifier, puis « Commit changes ».
+3. La page en ligne est à jour une à deux minutes plus tard.
+
+Champs principaux :
+
+| Champ | Rôle |
+|---|---|
+| `project.client`, `project.title` | En-tête de page |
+| `project.startDate` | Lundi de la semaine 1, au format `AAAA-MM-JJ` |
+| `project.updated` | Date affichée en haut à droite |
+| `project.example` | `true` affiche la mention « Données d'exemple » |
+| `sprints[].status` | `done`, `current` ou `upcoming` |
+| `sprints[].w0`, `w1` | Première et dernière semaine du sprint |
+| `sprints[].tasks[]` | `t` (intitulé) et `done` ; l'avancement en est déduit |
+| `sprints[].validation` | `label`, `done`, `date` |
+| `sprints[].deliverables[]` | `label` et `url` (https) |
+| `sprints[].needs[]` | Ce qui est attendu du client |
+| `sprints[].log[]` | `date` et `text` |
+| `sprints[].folders[]` | `kind` (`cr`, `livrable`, `doc`), `title`, `date`, `body`, `colors[]` (`name`, `hex`), `links[]` (`label`, `url`) |
+
+## Limites de cette version hébergée
+
+- Pas de mode édition dans la page : il n'existe que dans la version publiée comme artefact Claude.
+- Pas de dépôt de fichiers : pour une image ou un PDF, mettre un lien dans `links`.
+- Le dépôt et la page sont publics. Ne rien y mettre de confidentiel.

@@ -1,0 +1,396 @@
+{
+  "project": {
+    "client": "Client exemple",
+    "title": "Identité de marque et site web",
+    "startDate": "2026-10-19",
+    "updated": "2026-12-06",
+    "example": true
+  },
+  "sprints": [
+    {
+      "id": "s1",
+      "title": "Atelier d'identité de marque",
+      "subtitle": "Co-construction de l'identité de marque et du positionnement.",
+      "w0": 1,
+      "w1": 2,
+      "status": "done",
+      "validation": {
+        "label": "Plateforme de marque et piste graphique",
+        "done": true,
+        "date": "2026-10-30"
+      },
+      "tasks": [
+        {
+          "t": "Questionnaire de cadrage « Pourquoi ce rebranding ? » envoyé aux décisionnaires",
+          "done": true
+        },
+        {
+          "t": "Interview découverte avec les fondateurs",
+          "done": true
+        },
+        {
+          "t": "Analyse de l'existant et de 4 concurrents",
+          "done": true
+        },
+        {
+          "t": "Atelier d'identité de marque d'une demi-journée",
+          "done": true
+        },
+        {
+          "t": "Rédaction de la plateforme de marque et du brief créatif",
+          "done": true
+        },
+        {
+          "t": "3 pistes d'univers graphique sous forme de moodboards",
+          "done": true
+        },
+        {
+          "t": "Restitution et choix d'une piste en atelier",
+          "done": true
+        }
+      ],
+      "deliverables": [
+        {
+          "label": "Plateforme de marque",
+          "url": ""
+        },
+        {
+          "label": "Brief créatif",
+          "url": ""
+        },
+        {
+          "label": "Moodboards des 3 pistes",
+          "url": ""
+        }
+      ],
+      "needs": [],
+      "folders": [
+        {
+          "kind": "cr",
+          "title": "Atelier d'identité de marque",
+          "date": "2026-10-22",
+          "body": "Participants : les deux fondateurs, la responsable marketing et notre équipe. Durée : une demi-journée, en présentiel.\n\nCe que nous retenons\n- La marque s'adresse d'abord aux prescripteurs, avant le grand public.\n- Trois valeurs font consensus : exigence, proximité, clarté.\n- Le ton doit rester direct, sans jargon.\n\nSuites\n- Rédaction de la plateforme de marque sous une semaine.\n- Trois pistes d'univers graphique présentées le 30 octobre.",
+          "colors": [],
+          "links": []
+        },
+        {
+          "kind": "livrable",
+          "title": "Plateforme de marque",
+          "date": "2026-10-30",
+          "body": "Version validée le 30 octobre.\n\nElle réunit la raison d'être, la mission, la vision, les valeurs, la personnalité et le ton de la marque. Elle sert de référence pour toutes les décisions de design des sprints suivants.",
+          "colors": [],
+          "links": []
+        }
+      ],
+      "log": [
+        {
+          "date": "2026-10-22",
+          "text": "Atelier d'identité de marque tenu en présentiel, une demi-journée."
+        },
+        {
+          "date": "2026-10-30",
+          "text": "Piste B retenue lors de l'atelier de restitution. Plateforme de marque validée."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Conception du langage visuel",
+      "subtitle": "À partir de la piste retenue, sélection et conception des éléments de l'univers graphique.",
+      "w0": 3,
+      "w1": 5,
+      "status": "done",
+      "validation": {
+        "label": "Identité visuelle",
+        "done": true,
+        "date": "2026-11-20"
+      },
+      "tasks": [
+        {
+          "t": "Logo et ses déclinaisons (version complète, symbole seul, versions claire et sombre)",
+          "done": true
+        },
+        {
+          "t": "Palette de couleurs",
+          "done": true
+        },
+        {
+          "t": "Typographies",
+          "done": true
+        },
+        {
+          "t": "Principes de composition et de grille",
+          "done": true
+        },
+        {
+          "t": "Éléments graphiques, iconographie et direction photo",
+          "done": true
+        },
+        {
+          "t": "Mise en situation sur 3 supports représentatifs",
+          "done": true
+        }
+      ],
+      "deliverables": [
+        {
+          "label": "Identité visuelle présentée en situation",
+          "url": ""
+        }
+      ],
+      "needs": [],
+      "folders": [
+        {
+          "kind": "livrable",
+          "title": "Palette de couleurs validée",
+          "date": "2026-11-20",
+          "body": "Palette validée lors de la réunion de design du 20 novembre.\n\nEncre et Craie portent les textes et les fonds. Argile est réservée aux actions principales. Sauge et Sable servent aux aplats et aux illustrations.",
+          "colors": [
+            {
+              "name": "Encre",
+              "hex": "#1B2A3A"
+            },
+            {
+              "name": "Argile",
+              "hex": "#C96F4A"
+            },
+            {
+              "name": "Sauge",
+              "hex": "#7C9A84"
+            },
+            {
+              "name": "Sable",
+              "hex": "#EADFCB"
+            },
+            {
+              "name": "Craie",
+              "hex": "#F7F4EE"
+            }
+          ],
+          "links": []
+        },
+        {
+          "kind": "cr",
+          "title": "Réunion de design de fin de sprint",
+          "date": "2026-11-20",
+          "body": "Présentation de l'identité en situation sur trois supports : page d'accueil, publication pour les réseaux sociaux, document.\n\nDécisions\n- Identité visuelle validée.\n- Le symbole seul est retenu pour les petits formats.\n- La palette est arrêtée à cinq couleurs.\n\nSuites\n- Démarrage de l'arborescence du site la semaine suivante.",
+          "colors": [],
+          "links": []
+        }
+      ],
+      "log": [
+        {
+          "date": "2026-11-13",
+          "text": "Premier tour de retours intégré : symbole simplifié, palette resserrée à 5 couleurs."
+        },
+        {
+          "date": "2026-11-20",
+          "text": "Identité visuelle validée après le second tour de retours."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Conception du site web",
+      "subtitle": "Application de l'identité au site, de l'arborescence aux maquettes finales.",
+      "w0": 6,
+      "w1": 9,
+      "status": "current",
+      "validation": {
+        "label": "Maquettes",
+        "done": false,
+        "date": ""
+      },
+      "tasks": [
+        {
+          "t": "Arborescence et parcours utilisateurs",
+          "done": true
+        },
+        {
+          "t": "Zoning des pages principales",
+          "done": true
+        },
+        {
+          "t": "Design des pages types en responsive (ordinateur, tablette, mobile)",
+          "done": false
+        },
+        {
+          "t": "Design des composants réutilisables (boutons, cartes, formulaires, navigation)",
+          "done": false
+        },
+        {
+          "t": "Micro-interactions au survol et au focus",
+          "done": false
+        },
+        {
+          "t": "Prototype navigable",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        {
+          "label": "Arborescence du site",
+          "url": ""
+        },
+        {
+          "label": "Maquettes Figma",
+          "url": ""
+        },
+        {
+          "label": "Bibliothèque de composants",
+          "url": ""
+        },
+        {
+          "label": "Prototype navigable",
+          "url": ""
+        }
+      ],
+      "needs": [
+        "Vos retours sur le zoning sous 3 jours ouvrés",
+        "Textes et photos à livrer au début du sprint 4"
+      ],
+      "folders": [
+        {
+          "kind": "cr",
+          "title": "Point hebdomadaire du 4 décembre",
+          "date": "2026-12-04",
+          "body": "Présentation du zoning des pages principales.\n\nRetours attendus\n- Ordre des sections de la page d'accueil.\n- Contenu du pied de page.\n\nProchain point : design des pages types.",
+          "colors": [],
+          "links": []
+        }
+      ],
+      "log": [
+        {
+          "date": "2026-11-27",
+          "text": "Arborescence validée : 6 pages types, version Essentielle."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Zoning des pages principales présenté en point hebdomadaire."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Développement et mise en ligne",
+      "subtitle": "Construction du site, tests, publication et transfert.",
+      "w0": 9,
+      "w1": 12,
+      "status": "upcoming",
+      "validation": {
+        "label": "Recette, puis mise en ligne",
+        "done": false,
+        "date": ""
+      },
+      "tasks": [
+        {
+          "t": "Intégration des maquettes et paramétrage du gestionnaire de contenus",
+          "done": false
+        },
+        {
+          "t": "Intégration des contenus fournis",
+          "done": false
+        },
+        {
+          "t": "Référencement technique, performance et accessibilité",
+          "done": false
+        },
+        {
+          "t": "Recette sur le site de préproduction et corrections",
+          "done": false
+        },
+        {
+          "t": "Nom de domaine, DNS, HTTPS et mise en conformité légale",
+          "done": false
+        },
+        {
+          "t": "Publication, puis contrôle du site en ligne",
+          "done": false
+        },
+        {
+          "t": "Formation à la gestion du contenu et transfert des accès",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        {
+          "label": "Site de préproduction",
+          "url": ""
+        },
+        {
+          "label": "Site en ligne",
+          "url": ""
+        },
+        {
+          "label": "Guide d'utilisation et formation enregistrée",
+          "url": ""
+        }
+      ],
+      "needs": [
+        "Contenus (textes, photos) livrés au début du sprint",
+        "Accès au compte du nom de domaine",
+        "Validation écrite de la recette avant publication"
+      ],
+      "log": []
+    },
+    {
+      "id": "s5",
+      "title": "Mise à la charte et livraison des fichiers",
+      "subtitle": "Tous les principes, usages et éléments graphiques réunis dans un document de référence.",
+      "w0": 12,
+      "w1": 13,
+      "status": "upcoming",
+      "validation": {
+        "label": "Réception des livrables",
+        "done": false,
+        "date": ""
+      },
+      "tasks": [
+        {
+          "t": "Charte graphique récapitulant les principes, usages et éléments graphiques",
+          "done": false
+        },
+        {
+          "t": "Exports du logotype (fichiers sources, SVG, PNG, PDF)",
+          "done": false
+        },
+        {
+          "t": "Fichiers sources Figma et exports du webdesign",
+          "done": false
+        },
+        {
+          "t": "Couleurs et typographies prêtes à l'emploi",
+          "done": false
+        }
+      ],
+      "deliverables": [
+        {
+          "label": "Charte graphique en PDF",
+          "url": ""
+        },
+        {
+          "label": "Dossier de fichiers organisé et partagé",
+          "url": ""
+        }
+      ],
+      "needs": [],
+      "log": []
+    },
+    {
+      "id": "smxcb9lcp",
+      "title": "Nouvelle étape",
+      "subtitle": "",
+      "w0": 14,
+      "w1": 15,
+      "status": "upcoming",
+      "validation": {
+        "label": "",
+        "done": false,
+        "date": ""
+      },
+      "tasks": [],
+      "deliverables": [],
+      "needs": [],
+      "log": []
+    }
+  ]
+}
