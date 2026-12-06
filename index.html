@@ -98,6 +98,10 @@ h1{font-size:28px;line-height:1.2;letter-spacing:-.012em;text-wrap:balance}
 /* progress card */
 .num{display:flex;align-items:flex-start;gap:3px;font-size:40px;line-height:1;letter-spacing:-.022em;margin-bottom:18px}
 .num sup{font-size:17px;line-height:1;letter-spacing:0;margin-top:4px;vertical-align:baseline}
+.sum-h{margin-bottom:18px}
+.sum-h .num{font-size:32px;margin-bottom:0}
+.sum-h .num sup{font-size:15px;margin-top:3px}
+.sum-h .aside{margin-left:8px;white-space:nowrap}
 .pbar{height:6px;border-radius:2px;background:var(--sunken);overflow:hidden}
 .pbar i{position:relative;overflow:hidden;display:block;height:100%;border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:0 50%}
 .pbar.hue i{background:linear-gradient(90deg,var(--a),var(--b))}
@@ -488,13 +492,14 @@ function renderSum(){
   var nextV=sp.filter(function(s){return !(s.validation&&s.validation.done)&&s.status!=='done'})[0];
   var last=sp[sp.length-1];
   var t=today(),wk=Math.floor((t-start())/DAY/7)+1,N=nWeeks();
-  var wkTxt=wk<1?'Démarrage '+inDays(start()):wk>N?'Planning initial écoulé':'Semaine '+wk+' sur '+N;
+  var wkTxt=wk<1?'Démarrage '+inDays(start()):wk>N?'Planning initial écoulé':'Semaine '+wk;
   function cnt(st){return sp.filter(function(s){return s.status===st}).length}
   var nd=cnt('done'),nc=cnt('current'),nu=cnt('upcoming');
   kids(secSum,[
-    cardH('chart','Avancement global',wkTxt),
+    h('div',{class:'card-h sum-h'},
+      h('div',{class:'card-t'},icon('chart','mut'),h('h2',{text:'Avancement global'}),h('span',{class:'aside',text:wkTxt})),
+      h('div',{class:'num'},countUp(Math.round(ov*100)),h('sup',{text:'%'}))),
     h('div',{class:'sum-in'},h('div',null,
-    h('div',{class:'num'},countUp(Math.round(ov*100)),h('sup',{text:'%'})),
     h('div',{class:'meters'},
       h('div',null,h('div',{class:'meter-h'},h('span',{text:'Travaux réalisés'}),h('span',{text:pct(ov)})),
         h('div',{class:'pbar',role:'img','aria-label':'Travaux réalisés '+pct(ov)},h('i',{style:'width:'+Math.round(ov*100)+'%'}))),
