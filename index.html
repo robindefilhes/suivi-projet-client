@@ -107,7 +107,7 @@ h1{font-size:28px;line-height:1.2;letter-spacing:-.012em;text-wrap:balance}
 .legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;font-size:13px;line-height:18px;color:var(--muted)}
 .lg{display:inline-flex;align-items:center;gap:8px}
 .lg::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--c)}
-.sum-in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
+.sum-in{display:grid;grid-template-columns:minmax(0,1fr)}
 .stats-w{padding-left:40px;border-left:1px solid var(--line);display:flex}
 .stats{flex:1;display:flex;flex-direction:column;justify-content:center}
 .stat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:2px 20px;align-items:baseline;min-width:0;padding:12px 0;border-top:1px dashed var(--line)}
@@ -450,8 +450,7 @@ function renderHead(){
   secHead.replaceChildren(h('header',{class:'head'},
     h('div',{class:'head-main'},
       h('div',{class:'head-over'},h('span',{class:'label',text:'Suivi de projet'}),p.example?h('span',{class:'tag',text:"Données d'exemple"}):null),
-      h('h1',{text:p.client||'Client'}),
-      h('p',{class:'head-sub',text:p.title||''})),
+      h('h1',{text:p.client||'Client'})),
     h('div',{class:'head-side'},
       p.updated&&pd(p.updated)?h('span',{class:'label',text:'Mis à jour le '+fL.format(pd(p.updated))}):null,
       h('button',{class:'btn',type:'button',id:'theme-toggle',onclick:function(){setTheme(theme()==='dark'?'light':'dark')}},icon(theme()==='dark'?'sun':'moon'),theme()==='dark'?'Mode clair':'Mode sombre'),
@@ -504,11 +503,7 @@ function renderSum(){
     h('div',{class:'legend'},
       h('span',{class:'lg',style:'--c:var(--ok)',text:plural(nd,'étape terminée','étapes terminées')}),
       h('span',{class:'lg',style:'--c:var(--accent)',text:nc+' en cours'}),
-      h('span',{class:'lg',style:'--c:var(--faint)',text:nu+' à venir'}))),
-    h('div',{class:'stats-w'},h('div',{class:'stats'},
-      stat('layers','Étape en cours',curS?curS.title:(ov>=1?'Projet terminé':'Aucune'),curS?'Sprint '+num(curS)+' sur '+sp.length:null),
-      stat('flag','Prochaine échéance',nextV?(nextV.validation&&nextV.validation.label)||nextV.title:'Tout est validé',
-        nextV?fS.format(spEnd(nextV))+', '+inDays(spEnd(nextV)):null))))
+      h('span',{class:'lg',style:'--c:var(--faint)',text:nu+' à venir'}))))
   ]);
 }
 
@@ -592,7 +587,7 @@ function renderDetail(){
         log.length?card('chat','Journal et décisions',null,
           h('ul',{class:'log'},log.map(function(e){var d=pd(e.date);return h('li',null,h('time',{text:d?fS.format(d):''}),h('span',{text:e.text}))}))):null),
       h('div',{class:'d-col'},
-        card('flag','Validation',null,
+        card('flag',v.done?'Validation':'Prochaine échéance',null,
           h('div',{class:'valid'+(v.done?' ok':'')},h('span',{class:'vi'},v.done?icon('check'):icon('clock')),
             h('div',{class:'valid-b'},h('span',{class:'valid-t',text:v.label||'Validation du sprint'}),
               h('span',{class:'label',text:v.done?(pd(v.date)?'Validée le '+fL.format(pd(v.date)):'Validée'):'Attendue le '+fL.format(spEnd(s))+', '+inDays(spEnd(s))})))),
