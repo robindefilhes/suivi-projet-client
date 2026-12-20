@@ -152,6 +152,12 @@ h1{font-size:28px;line-height:1.2;letter-spacing:-.012em;text-wrap:balance}
 .g-row:hover::before,.row:hover::before,.g-row.hov::before,.row.hov::before{opacity:.5}
 .folder:hover::before,.g-row.sel::before,.row.sel::before{opacity:1}
 .g-row.sel::after,.row.sel::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;background:linear-gradient(100deg,color-mix(in srgb,var(--b) 70%,transparent),color-mix(in srgb,var(--a) 18%,transparent) 55%,transparent 80%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+/* planning rows: glass on hover, a tinted glass lens when selected */
+.g-row,.g-lab{border-radius:14px}
+.g-row::before{background:var(--btn-bg);box-shadow:var(--btn-sh)}
+.g-row:hover::before,.g-row.hov::before{opacity:1}
+.g-row.sel::before{opacity:1;background:linear-gradient(100deg,color-mix(in srgb,var(--a) 24%,transparent),transparent 62%),var(--lens-bg);box-shadow:var(--lens-sh)}
+.g-row.sel::after{display:none}
 
 /* step list */
 .rows{display:flex;flex-direction:column;gap:2px;margin:0 -12px}
@@ -327,7 +333,7 @@ select.inp{background:var(--surface)}
   @keyframes rise{from{opacity:0;transform:translateY(6px)}}
   @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.99)}}
   @keyframes grow{from{transform:scaleX(0)}}
-  .g-row.sel::before,.row.sel::before,.folder:hover::before{animation:drift 6s ease-in-out infinite alternate}
+  .row.sel::before,.folder:hover::before{animation:drift 6s ease-in-out infinite alternate}
   .m-head::before{animation:drift 9s ease-in-out infinite alternate}
   .fade{animation:rise .35s cubic-bezier(.2,.8,.2,1) both}
   dialog.modal[open]{animation:pop .26s cubic-bezier(.2,.8,.2,1)}
