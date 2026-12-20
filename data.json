@@ -6,14 +6,12 @@
     "updated": "2026-12-20",
     "example": false
   },
-  "support": {
-    "title": "Accompagnement",
-    "subtitle": "Tout au long du projet",
-    "items": [
-      "Suivi de la relation : prise de brief, retours, animation des réunions",
-      "Conseils et suivi en création"
-    ]
-  },
+  "events": [
+    {
+      "label": "Prochain échange",
+      "date": "2026-12-23"
+    }
+  ],
   "sprints": [
     {
       "id": "s1",

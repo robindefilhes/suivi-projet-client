@@ -20,7 +20,7 @@ Champs principaux :
 | `project.startDate` | Lundi de la semaine 1, au format `AAAA-MM-JJ` |
 | `project.updated` | Date affichée en haut à droite |
 | `project.example` | `true` affiche la mention « Données d'exemple » |
-| `support` | Encart transversal de la synthèse : `title`, `subtitle`, `items[]` (texte). Masqué si `items` est vide |
+| `events[]` | Échanges à venir : `label` et `date` (`AAAA-MM-JJ`). Le prochain s'affiche dans « Prochaine échéance », avec la validation du sprint en cours |
 | `sprints[].status` | `done`, `current` ou `upcoming` |
 | `sprints[].w0`, `w1` | Première et dernière semaine du sprint (du lundi au vendredi) |
 | `sprints[].start`, `end` | Facultatif : dates précises `AAAA-MM-JJ`, prioritaires sur `w0` / `w1` pour le planning et les échéances |
