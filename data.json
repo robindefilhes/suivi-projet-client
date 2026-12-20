@@ -53,6 +53,14 @@
         {
           "label": "Moodboards des pistes d'univers graphique",
           "url": ""
+        },
+        {
+          "label": "Fichier Figma de l'identité de marque",
+          "url": "https://www.figma.com/design/3eojhtsv7ywe6ZgDNlO3Z9/Brand-concept?node-id=2-54"
+        },
+        {
+          "label": "Document de copywriting",
+          "url": "https://docs.google.com/document/d/1Fhv5SUvSgcDDDTZeygla3XKJsyKKlaPeaxY3QmU0uOI/edit"
         }
       ],
       "needs": [],
@@ -82,7 +90,7 @@
         },
         {
           "t": "Recherches et explorations graphiques",
-          "done": false
+          "done": true
         },
         {
           "t": "Éléments graphiques, iconographie et direction photo",
