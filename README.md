@@ -24,6 +24,7 @@ Champs principaux :
 | `sprints[].status` | `done`, `current` ou `upcoming` |
 | `sprints[].w0`, `w1` | Première et dernière semaine du sprint (du lundi au vendredi) |
 | `sprints[].start`, `end` | Facultatif : dates précises `AAAA-MM-JJ`, prioritaires sur `w0` / `w1` pour le planning et les échéances |
+| `sprints[].weight` | Facultatif : poids du sprint dans l'avancement global, en semaines (par défaut, sa durée) |
 | `sprints[].tasks[]` | `t` (intitulé) et `done` ; l'avancement en est déduit |
 | `sprints[].validation` | `label`, `done`, `date` |
 | `sprints[].deliverables[]` | `label` et `url` (https) |

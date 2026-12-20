@@ -23,6 +23,7 @@
       "w1": 1,
       "start": "2026-12-15",
       "end": "2026-12-16",
+      "weight": 1,
       "status": "done",
       "validation": {
         "label": "Choix d'une piste graphique en atelier",
