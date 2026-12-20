@@ -18,7 +18,6 @@ Champs principaux :
 |---|---|
 | `project.client`, `project.title` | En-tête de page |
 | `project.startDate` | Lundi de la semaine 1, au format `AAAA-MM-JJ` |
-| `project.weeks` | Facultatif : nombre minimal de semaines affichées dans le planning |
 | `project.updated` | Date affichée en haut à droite |
 | `project.example` | `true` affiche la mention « Données d'exemple » |
 | `events[]` | Échanges à venir : `label`, `date` (`AAAA-MM-JJ`) et `url` facultatif (lien de visio en https). Le prochain s'affiche dans « Prochaine échéance », avec la validation du sprint en cours |
