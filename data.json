@@ -125,7 +125,7 @@
     },
     {
       "id": "s3",
-      "title": "Conception du site web",
+      "title": "Website et assets",
       "subtitle": "Maquettes des pages, composants, construction, tests et publication.",
       "w0": 3,
       "w1": 5,
@@ -181,7 +181,7 @@
     },
     {
       "id": "s4",
-      "title": "Lancement",
+      "title": "Supports et exports",
       "subtitle": "Le système de marque, les fichiers sources et les ajustements après la mise en ligne.",
       "w0": 5,
       "w1": 6,
