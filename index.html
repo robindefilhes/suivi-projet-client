@@ -143,7 +143,6 @@ h1{font-size:28px;line-height:1.2;letter-spacing:-.012em;text-wrap:balance}
 .stat:first-child{border-top:0;padding-top:0}
 .stat:last-child{padding-bottom:0}
 .stat .label:last-child{grid-column:2}
-.grid21{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px}
 .stat-v{line-height:1.35;overflow-wrap:anywhere}
 
 /* shared selection wash: a fine gradient that drifts while selected */
@@ -172,7 +171,7 @@ h1{font-size:28px;line-height:1.2;letter-spacing:-.012em;text-wrap:balance}
 
 /* planning */
 .g-scroll{overflow-x:auto;margin:0 -12px -12px;padding-bottom:12px}
-.g{position:relative;min-width:620px;padding-bottom:30px;--lab:224px;--gh:42px}
+.g{position:relative;min-width:760px;padding-bottom:30px;--lab:360px;--gh:42px}
 .g-headrow,.g-row{display:grid;grid-template-columns:var(--lab) minmax(0,1fr) 12px}
 .g-headrow{height:var(--gh)}
 .g-weeks{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));border-bottom:1px solid var(--line)}
@@ -184,6 +183,7 @@ h1{font-size:28px;line-height:1.2;letter-spacing:-.012em;text-wrap:balance}
 .g-lab{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:14px;padding:8px 16px 8px 12px;min-width:0;border-radius:10px}
 .nm{flex:1;min-width:0;line-height:20px;overflow-wrap:anywhere}
 .pc{font-size:13px;color:var(--muted)}
+.g-lab .row-v{flex:none}
 .g-track{position:relative}
 .bar{position:absolute;top:50%;height:10px;margin-top:-5px;border-radius:3px;overflow:hidden;background:color-mix(in srgb,var(--a) 24%,var(--surface))}
 .bar i{position:relative;overflow:hidden;display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--a),var(--b));transform-origin:0 50%}
@@ -309,9 +309,12 @@ select.inp{background:var(--surface)}
 .support-h h3{margin:0;font-size:15px;line-height:20px;font-weight:inherit}
 .support-h .label{margin-left:auto}
 .nexts{display:flex;flex-direction:column;gap:16px}
+.meet{display:inline-flex;align-items:center;gap:6px;margin-top:4px;font-size:14px;line-height:18px;color:var(--link);text-decoration:none}
+.meet:hover{text-decoration:underline;text-underline-offset:3px}
+.meet .ico{width:14px;height:14px}
 
 @media (max-width:900px){
-  .grid21,.d-grid,.sum-in,.sum-in.two{grid-template-columns:minmax(0,1fr)}
+  .d-grid,.sum-in,.sum-in.two{grid-template-columns:minmax(0,1fr)}
   .sum-in.two{gap:24px}
   .sum-in{gap:24px}
   .stats-w{padding:20px 0 0;border-left:0;border-top:1px solid var(--line)}
@@ -319,7 +322,8 @@ select.inp{background:var(--surface)}
 @media (max-width:640px){
   #app{padding-block:28px 120px;gap:20px}
   .card{padding:20px;border-radius:18px}
-  .g{--lab:180px;min-width:600px}
+  .g{--lab:250px;min-width:660px}
+  .g-lab .row-v .ico{display:none}
   .d-nav{margin-left:0}
   .form{grid-template-columns:1fr 1fr}
   .fld.w2{grid-column:1 / -1}
@@ -344,10 +348,9 @@ select.inp{background:var(--surface)}
   @keyframes slideL{from{opacity:0;transform:translateX(-18px)}}
   @keyframes slideR{from{opacity:0;transform:translateX(18px)}}
   @keyframes pulse{from{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 50%,transparent)}to{box-shadow:0 0 0 8px color-mix(in srgb,var(--accent) 0%,transparent)}}
-  .boot > section,.boot .grid21 > section{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
+  .boot > section{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
   .boot > section:nth-child(3){animation-delay:.06s}
-  .boot .grid21 > section:nth-child(1){animation-delay:.12s}
-  .boot .grid21 > section:nth-child(2){animation-delay:.18s}
+  .boot > section:nth-child(4){animation-delay:.12s}
   .boot > .detail{animation-delay:.24s}
   .fade .list li,.fade .log li,.fade .folder,.m-body .sw,.m-body .fig{animation:rise .4s cubic-bezier(.2,.8,.2,1) both}
   .fade :nth-child(2){animation-delay:.04s}.fade :nth-child(3){animation-delay:.08s}.fade :nth-child(4){animation-delay:.12s}
@@ -374,7 +377,7 @@ select.inp{background:var(--surface)}
 </head>
 <body>
 <div id="app"></div>
-<script type="application/json" id="app-data">{"project":{"client":"Projet K-01","title":"Identité de marque et site web","startDate":"2026-12-14","updated":"2026-12-20","example":false},"events":[{"label":"Prochain échange","date":"2026-12-23"}],"sprints":[{"id":"s1","title":"L'essence de la marque","subtitle":"Co-construction de l'identité de marque et du positionnement. Nous vous soumettons 2 à 3 moodboards pour orienter le travail sans perdre de temps, puis nous choisissons une piste ensemble lors d'un atelier d'environ 1 h 30.","w0":1,"w1":1,"start":"2026-12-15","end":"2026-12-16","weight":1,"status":"done","validation":{"label":"Choix d'une piste graphique en atelier","done":true,"date":"2026-12-16"},"tasks":[{"t":"Interview découverte","done":true},{"t":"Co-création d'un brief créatif","done":true},{"t":"2 à 3 pistes d'univers graphique sous forme de moodboards","done":true},{"t":"Restitution et atelier d'identité de marque (en ligne ou en présentiel)","done":true}],"deliverables":[{"label":"Brief créatif","url":""},{"label":"Moodboards des pistes d'univers graphique","url":""},{"label":"Fichier Figma de l'identité de marque","url":"https://www.figma.com/design/3eojhtsv7ywe6ZgDNlO3Z9/Brand-concept?node-id=2-54"},{"label":"Document de copywriting","url":"https://docs.google.com/document/d/1Fhv5SUvSgcDDDTZeygla3XKJsyKKlaPeaxY3QmU0uOI/edit"}],"needs":[],"folders":[],"log":[]},{"id":"s2","title":"Conception et définition du langage visuel","subtitle":"À partir de l'atelier précédent, sélection et conception des éléments de l'univers graphique retenu. Nous corrigeons et affinons la piste choisie, puis nous la développons.","w0":1,"w1":2,"start":"2026-12-17","end":"2026-12-24","status":"current","validation":{"label":"Langage visuel","done":false,"date":""},"tasks":[{"t":"Logo et ses déclinaisons","done":false},{"t":"Couleurs, typographies, principes de composition","done":true},{"t":"Recherches et explorations graphiques","done":true},{"t":"Éléments graphiques, iconographie et direction photo","done":false},{"t":"Mises en situation","done":false}],"deliverables":[{"label":"Logo et ses déclinaisons","url":""},{"label":"Couleurs, typographies et principes de composition","url":""},{"label":"Mises en situation","url":""}],"needs":[],"folders":[],"log":[]},{"id":"s3","title":"Conception du site web","subtitle":"Maquettes des pages, composants, construction, tests et publication.","w0":3,"w1":6,"status":"upcoming","validation":{"label":"Maquettes, puis publication du site","done":false,"date":""},"tasks":[{"t":"Arborescence du site et parcours utilisateurs","done":false},{"t":"Design des master pages en responsive","done":false},{"t":"Design des composants","done":false},{"t":"Interactions et animations","done":false},{"t":"Intégration (responsive et performances)","done":false},{"t":"Publication et transferts","done":false}],"deliverables":[{"label":"Arborescence et parcours utilisateurs","url":""},{"label":"Maquettes des master pages","url":""},{"label":"Site publié","url":""}],"needs":[],"folders":[],"log":[]},{"id":"s4","title":"Lancement","subtitle":"Le système de marque, les fichiers sources et les ajustements après la mise en ligne.","w0":6,"w1":7,"status":"upcoming","validation":{"label":"Réception du système de marque et des fichiers sources","done":false,"date":""},"tasks":[{"t":"Charte graphique","done":false},{"t":"Bibliothèque Figma","done":false},{"t":"Gabarits de présentation","done":false},{"t":"Règles de production","done":false},{"t":"Kit de publications : modèles pour la communication et les réseaux sociaux","done":false},{"t":"Exports de tous les fichiers sources","done":false},{"t":"Corrections et ajustements après la mise en ligne","done":false}],"deliverables":[{"label":"Charte graphique","url":""},{"label":"Bibliothèque Figma","url":""},{"label":"Gabarits de présentation","url":""},{"label":"Kit de publications","url":""},{"label":"Fichiers sources","url":""}],"needs":[],"folders":[],"log":[]}]}</script>
+<script type="application/json" id="app-data">{"project":{"client":"Projet K-01","title":"Identité de marque et site web","startDate":"2026-12-14","updated":"2026-12-20","example":false},"events":[{"label":"Prochain échange","date":"2026-12-23","url":"https://meet.google.com/yzc-yvnw-rmo"}],"sprints":[{"id":"s1","title":"L'essence de la marque","subtitle":"Co-construction de l'identité de marque et du positionnement. Nous vous soumettons 2 à 3 moodboards pour orienter le travail sans perdre de temps, puis nous choisissons une piste ensemble lors d'un atelier d'environ 1 h 30.","w0":1,"w1":1,"start":"2026-12-15","end":"2026-12-16","weight":1,"status":"done","validation":{"label":"Choix d'une piste graphique en atelier","done":true,"date":"2026-12-16"},"tasks":[{"t":"Interview découverte","done":true},{"t":"Co-création d'un brief créatif","done":true},{"t":"2 à 3 pistes d'univers graphique sous forme de moodboards","done":true},{"t":"Restitution et atelier d'identité de marque (en ligne ou en présentiel)","done":true}],"deliverables":[{"label":"Brief créatif","url":""},{"label":"Moodboards des pistes d'univers graphique","url":""},{"label":"Fichier Figma de l'identité de marque","url":"https://www.figma.com/design/3eojhtsv7ywe6ZgDNlO3Z9/Brand-concept?node-id=2-54"},{"label":"Document de copywriting","url":"https://docs.google.com/document/d/1Fhv5SUvSgcDDDTZeygla3XKJsyKKlaPeaxY3QmU0uOI/edit"}],"needs":[],"folders":[],"log":[]},{"id":"s2","title":"Conception et définition du langage visuel","subtitle":"À partir de l'atelier précédent, sélection et conception des éléments de l'univers graphique retenu. Nous corrigeons et affinons la piste choisie, puis nous la développons.","w0":1,"w1":2,"start":"2026-12-17","end":"2026-12-24","status":"current","validation":{"label":"Langage visuel","done":false,"date":""},"tasks":[{"t":"Logo et ses déclinaisons","done":false},{"t":"Couleurs, typographies, principes de composition","done":true},{"t":"Recherches et explorations graphiques","done":true},{"t":"Éléments graphiques, iconographie et direction photo","done":false},{"t":"Mises en situation","done":false}],"deliverables":[{"label":"Logo et ses déclinaisons","url":""},{"label":"Couleurs, typographies et principes de composition","url":""},{"label":"Mises en situation","url":""}],"needs":[],"folders":[],"log":[]},{"id":"s3","title":"Conception du site web","subtitle":"Maquettes des pages, composants, construction, tests et publication.","w0":3,"w1":6,"status":"upcoming","validation":{"label":"Maquettes, puis publication du site","done":false,"date":""},"tasks":[{"t":"Arborescence du site et parcours utilisateurs","done":false},{"t":"Design des master pages en responsive","done":false},{"t":"Design des composants","done":false},{"t":"Interactions et animations","done":false},{"t":"Intégration (responsive et performances)","done":false},{"t":"Publication et transferts","done":false}],"deliverables":[{"label":"Arborescence et parcours utilisateurs","url":""},{"label":"Maquettes des master pages","url":""},{"label":"Site publié","url":""}],"needs":[],"folders":[],"log":[]},{"id":"s4","title":"Lancement","subtitle":"Le système de marque, les fichiers sources et les ajustements après la mise en ligne.","w0":6,"w1":7,"status":"upcoming","validation":{"label":"Réception du système de marque et des fichiers sources","done":false,"date":""},"tasks":[{"t":"Charte graphique","done":false},{"t":"Bibliothèque Figma","done":false},{"t":"Gabarits de présentation","done":false},{"t":"Règles de production","done":false},{"t":"Kit de publications : modèles pour la communication et les réseaux sociaux","done":false},{"t":"Exports de tous les fichiers sources","done":false},{"t":"Corrections et ajustements après la mise en ligne","done":false}],"deliverables":[{"label":"Charte graphique","url":""},{"label":"Bibliothèque Figma","url":""},{"label":"Gabarits de présentation","url":""},{"label":"Kit de publications","url":""},{"label":"Fichiers sources","url":""}],"needs":[],"folders":[],"log":[]}]}</script>
 <script id="app-code">
 (function(){
 'use strict';
@@ -487,10 +490,10 @@ function allFolders(){var out=[];cur().sprints.forEach(function(s){(s.folders||[
 function cardH(ic,title,aside,cls){return h('div',{class:'card-h'},h('div',{class:'card-t'},ic?icon(ic,cls||'mut'):null,h('h2',{text:title})),aside?h('span',{class:'aside',text:aside}):null)}
 
 /* ---------- sections ---------- */
-var secHead=h('section'),secProj=h('section'),secSum=h('section',{class:'card'}),secSteps=h('section',{class:'card'}),secGantt=h('section',{class:'card'}),secDetail=h('section',{class:'detail'}),secBar=h('div');
+var secHead=h('section'),secProj=h('section'),secSum=h('section',{class:'card'}),secGantt=h('section',{class:'card'}),secDetail=h('section',{class:'detail'}),secBar=h('div');
 app.appendChild(secHead);app.appendChild(secProj);
 app.appendChild(secSum);
-app.appendChild(h('div',{class:'grid21'},secGantt,secSteps));
+app.appendChild(secGantt);
 app.appendChild(secDetail);app.appendChild(secBar);
 
 function renderHead(){
@@ -535,7 +538,7 @@ function nextVal(){return cur().sprints.filter(function(s){return !(s.validation
 function nextBlock(){
   var t=today(),items=[];
   var ev=(cur().events||[]).map(function(e){return {e:e,d:pd(e.date)}}).filter(function(x){return x.d&&x.d>=t}).sort(function(a,b){return a.d-b.d})[0];
-  if(ev)items.push({ic:'chat',t:ev.e.label||'Prochain échange',d:ev.d});
+  if(ev)items.push({ic:'chat',t:ev.e.label||'Prochain échange',d:ev.d,url:HTTPS.test(ev.e.url||'')?ev.e.url:''});
   var s=nextVal();
   if(s)items.push({ic:'flag',t:'Validation : '+((s.validation&&s.validation.label)||s.title),d:spEnd(s),st:hue(s)});
   if(!items.length)return null;
@@ -544,7 +547,8 @@ function nextBlock(){
     h('div',{class:'support-h'},icon('cal','mut'),h('h3',{text:'Prochaine échéance'})),
     h('div',{class:'nexts'},items.map(function(x){
       return h('div',{class:'valid',style:x.st||null},h('span',{class:'vi'},icon(x.ic)),
-        h('div',{class:'valid-b'},h('span',{class:'valid-t',text:x.t}),h('span',{class:'label',text:cap(fW.format(x.d))+', '+inDays(x.d)})));
+        h('div',{class:'valid-b'},h('span',{class:'valid-t',text:x.t}),h('span',{class:'label',text:cap(fW.format(x.d))+', '+inDays(x.d)}),
+          x.url?h('a',{class:'meet',href:x.url,target:'_blank',rel:'noopener noreferrer'},'Rejoindre sur Google Meet',icon('ext')):null));
     }))));
 }
 function renderSum(){
@@ -574,21 +578,11 @@ function renderSum(){
   ]);
 }
 
-function renderSteps(){
-  var sp=cur().sprints;
-  kids(secSteps,[
-    cardH('layers','Étapes',plural(sp.length,'sprint','sprints')),
-    sp.length?h('div',{class:'rows'},sp.map(function(s){
-      var sub=s.status==='done'?(s.validation&&s.validation.done&&pd(s.validation.date)?'Validée le '+fS.format(pd(s.validation.date)):'Terminée')
-        :s.status==='current'?'Validation le '+fS.format(spEnd(s))
-        :'À partir du '+fS.format(sStart(s));
-      return h('button',{class:'row'+(s.id===sel?' sel':''),type:'button',style:hue(s),'data-sid':s.id,'aria-pressed':s.id===sel?'true':'false',onclick:function(){pick(s.id)}},
-        h('span',{class:'chip',text:num(s)}),
-        h('span',{class:'row-b'},h('span',{class:'row-t',text:s.title}),h('span',{class:'row-s',text:sub})),
-        h('span',{class:'row-v'},stIcon(s),h('span',{text:pct(prog(s))})));
-    })):h('p',{class:'note',text:'Aucune étape pour le moment.'}),
-    draft?h('button',{class:'btn sm',type:'button',onclick:addSprint},icon('plus'),'Ajouter une étape'):null
-  ]);
+/* the status line under a sprint's name: validated, due, or starting date */
+function stepSub(s){
+  return s.status==='done'?(s.validation&&s.validation.done&&pd(s.validation.date)?'Validée le '+fS.format(pd(s.validation.date)):'Terminée')
+    :s.status==='current'?'Validation le '+fS.format(spEnd(s))
+    :'À partir du '+fS.format(sStart(s));
 }
 
 function renderGantt(){
@@ -603,14 +597,18 @@ function renderGantt(){
       var p=prog(s),l=sOff(s)/7/N*100,wd=sLen(s)/7/N*100;
       return h('div',{class:'g-row'+(s.id===sel?' sel':''),style:hue(s),'data-sid':s.id,onclick:function(){pick(s.id)}},
         h('button',{class:'g-lab',type:'button','aria-pressed':s.id===sel?'true':'false'},
-          h('span',{class:'chip',text:num(s)}),h('span',{class:'nm',text:s.title}),h('span',{class:'pc',text:pct(p)})),
+          h('span',{class:'chip',text:num(s)}),
+          h('span',{class:'row-b nm'},h('span',{class:'row-t',text:s.title}),h('span',{class:'row-s',text:stepSub(s)})),
+          h('span',{class:'row-v'},stIcon(s),h('span',{class:'pc',text:pct(p)}))),
         h('div',{class:'g-track'},
           h('div',{class:'bar '+s.status,style:'left:calc('+l+'% + 2px);width:max(8px,calc('+wd+'% - 3px))',title:ST[s.status]+' · '+pct(p)},
             s.status==='upcoming'&&p===0?null:h('i',{style:'width:'+Math.round(p*100)+'%'}))),
         h('div'));
     }));
   if(pos>=0&&pos<=N)g.appendChild(h('div',{class:'g-today',style:'left:calc(var(--lab) + (100% - var(--lab) - 12px) * '+(pos/N).toFixed(4)+')'},h('span',{text:"Aujourd'hui"})));
-  kids(secGantt,[cardH('cal','Planning',plural(N,'semaine','semaines')+' · début le '+fL.format(start())),h('div',{class:'g-scroll'},g)]);
+  kids(secGantt,[cardH('cal','Planning',plural(sp.length,'sprint','sprints')+' · '+plural(N,'semaine','semaines')+' · début le '+fL.format(start())),
+    sp.length?h('div',{class:'g-scroll'},g):h('p',{class:'note',text:'Aucune étape pour le moment.'}),
+    draft?h('button',{class:'btn sm',type:'button',onclick:addSprint},icon('plus'),'Ajouter une étape'):null]);
 }
 
 function renderDetail(){
@@ -789,6 +787,7 @@ function eventRows(){
       return h('div',{class:'rw'},
         h('input',{class:'inp',type:'text',value:x.label||'','aria-label':'Intitulé de l\'échange '+(i+1),oninput:function(e){x.label=e.target.value;touch()}}),
         h('input',{class:'inp d',type:'date',value:x.date||'','aria-label':'Date de l\'échange '+(i+1),oninput:function(e){x.date=e.target.value;touch()}}),
+        h('input',{class:'inp',type:'url',placeholder:'Lien de visio (https)',value:x.url||'','aria-label':'Lien de l\'échange '+(i+1),oninput:function(e){x.url=e.target.value;touch()}}),
         xBtn('Supprimer la ligne',function(){ev.splice(i,1);touch();renderProj()}));
     })),
     addBtn('Ajouter un échange',function(){ev.push({label:'Prochain échange',date:''});touch();renderProj()}));
@@ -906,7 +905,7 @@ function publish(){
 
 /* ---------- boot ---------- */
 function defaultSel(){var sp=cur().sprints,c=sp.filter(function(s){return s.status==='current'})[0]||sp.filter(function(s){return s.status==='upcoming'})[0]||sp[sp.length-1];return c?c.id:null}
-function renderLive(){renderHead();renderSum();renderSteps();renderGantt()}
+function renderLive(){renderHead();renderSum();renderGantt()}
 function renderAll(){renderLive();renderProj();renderDetail();renderBar()}
 sel=ss('sp-sel');if(!byId(sel))sel=defaultSel();
 if(ss('sp-flash')){flash='Publié. Votre client voit maintenant cette version.';ss('sp-flash',null)}
