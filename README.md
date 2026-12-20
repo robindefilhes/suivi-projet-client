@@ -22,7 +22,8 @@ Champs principaux :
 | `project.example` | `true` affiche la mention « Données d'exemple » |
 | `support` | Encart transversal de la synthèse : `title`, `subtitle`, `items[]` (texte). Masqué si `items` est vide |
 | `sprints[].status` | `done`, `current` ou `upcoming` |
-| `sprints[].w0`, `w1` | Première et dernière semaine du sprint |
+| `sprints[].w0`, `w1` | Première et dernière semaine du sprint (du lundi au vendredi) |
+| `sprints[].start`, `end` | Facultatif : dates précises `AAAA-MM-JJ`, prioritaires sur `w0` / `w1` pour le planning et les échéances |
 | `sprints[].tasks[]` | `t` (intitulé) et `done` ; l'avancement en est déduit |
 | `sprints[].validation` | `label`, `done`, `date` |
 | `sprints[].deliverables[]` | `label` et `url` (https) |
