@@ -20,6 +20,7 @@ Champs principaux :
 | `project.startDate` | Lundi de la semaine 1, au format `AAAA-MM-JJ` |
 | `project.updated` | Date affichée en haut à droite |
 | `project.example` | `true` affiche la mention « Données d'exemple » |
+| `support` | Encart transversal de la synthèse : `title`, `subtitle`, `items[]` (texte). Masqué si `items` est vide |
 | `sprints[].status` | `done`, `current` ou `upcoming` |
 | `sprints[].w0`, `w1` | Première et dernière semaine du sprint |
 | `sprints[].tasks[]` | `t` (intitulé) et `done` ; l'avancement en est déduit |
