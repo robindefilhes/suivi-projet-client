@@ -311,9 +311,8 @@ select.inp{background:var(--surface)}
 .support-h h3{margin:0;font-size:15px;line-height:20px;font-weight:inherit}
 .support-h .label{margin-left:auto}
 .nexts{display:flex;flex-direction:column;gap:16px}
-.valid-t .meet{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;width:26px;height:26px;margin:-4px 0 -3px 8px;border-radius:50%;background:var(--btn-bg);box-shadow:var(--btn-sh);color:var(--link);transition:background .2s,transform .2s}
-.valid-t .meet:hover{background:var(--btn-hi);transform:scale(1.08)}
-.valid-t .meet .ico{width:16px;height:16px}
+.valid a.vi.meet{background:var(--btn-bg);box-shadow:var(--btn-sh);color:var(--link);text-decoration:none;transition:background .2s,transform .2s}
+.valid a.vi.meet:hover{background:var(--btn-hi);transform:scale(1.08)}
 
 @media (max-width:900px){
   .d-grid,.sum-in,.sum-in.two{grid-template-columns:minmax(0,1fr)}
@@ -551,9 +550,9 @@ function nextBlock(){
   return h('div',{class:'stats-w'},h('div',{class:'support'},
     h('div',{class:'support-h'},icon('cal','mut'),h('h3',{text:'Prochaine échéance'})),
     h('div',{class:'nexts'},items.map(function(x){
-      return h('div',{class:'valid',style:x.st||null},h('span',{class:'vi'},icon(x.ic)),
-        h('div',{class:'valid-b'},h('span',{class:'valid-t'},x.t,
-            x.url?h('a',{class:'meet',href:x.url,target:'_blank',rel:'noopener noreferrer','aria-label':'Rejoindre sur Google Meet',title:'Rejoindre sur Google Meet'},icon('video')):null),
+      return h('div',{class:'valid',style:x.st||null},
+        x.url?h('a',{class:'vi meet',href:x.url,target:'_blank',rel:'noopener noreferrer','aria-label':'Rejoindre sur Google Meet',title:'Rejoindre sur Google Meet'},icon('video')):h('span',{class:'vi'},icon(x.ic)),
+        h('div',{class:'valid-b'},h('span',{class:'valid-t'},x.t),
           h('span',{class:'label',text:cap(fW.format(x.d))+(x.tm?' à '+x.tm:'')+', '+inDays(x.d)})));
     }))));
 }
