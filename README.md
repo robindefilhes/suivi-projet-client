@@ -20,7 +20,7 @@ Champs principaux :
 | `project.startDate` | Lundi de la semaine 1, au format `AAAA-MM-JJ` |
 | `project.updated` | Date affichée en haut à droite |
 | `project.example` | `true` affiche la mention « Données d'exemple » |
-| `events[]` | Échanges à venir : `label`, `date` (`AAAA-MM-JJ`) et `url` facultatif (lien de visio en https). Le prochain s'affiche dans « Prochaine échéance », avec la validation du sprint en cours |
+| `events[]` | Échanges à venir : `label`, `date` (`AAAA-MM-JJ`), `time` facultatif (`HH:MM`, affiché « 14 h 30 ») et `url` facultatif (lien de visio en https). Le prochain s'affiche dans « Prochaine échéance », avec la validation du sprint en cours |
 | `sprints[].status` | `done`, `current` ou `upcoming` |
 | `sprints[].w0`, `w1` | Première et dernière semaine du sprint (du lundi au vendredi) |
 | `sprints[].start`, `end` | Facultatif : dates précises `AAAA-MM-JJ`, prioritaires sur `w0` / `w1` pour le planning et les échéances |

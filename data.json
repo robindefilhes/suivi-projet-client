@@ -3,13 +3,14 @@
     "client": "Unchallenged",
     "title": "Identité de marque et site web",
     "startDate": "2026-12-14",
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "example": false
   },
   "events": [
     {
       "label": "Prochain échange",
       "date": "2026-12-23",
+      "time": "14:30",
       "url": "https://meet.google.com/yzc-yvnw-rmo"
     }
   ],
@@ -98,7 +99,7 @@
         },
         {
           "t": "Éléments graphiques, iconographie et direction photo",
-          "done": false
+          "done": true
         },
         {
           "t": "Mises en situation",
