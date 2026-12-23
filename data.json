@@ -118,6 +118,14 @@
         {
           "label": "Mises en situation",
           "url": ""
+        },
+        {
+          "label": "Présentation du langage visuel",
+          "url": "https://robindefilhes.github.io/unchallenged/deck/"
+        },
+        {
+          "label": "Générateur de gravure en ligne",
+          "url": "https://robindefilhes.github.io/unchallenged/engraving-live/"
         }
       ],
       "needs": [],
