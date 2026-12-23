@@ -139,6 +139,7 @@
       "w0": 3,
       "w1": 5,
       "status": "upcoming",
+      "progress": 10,
       "validation": {
         "label": "Maquettes, puis publication du site",
         "done": false,

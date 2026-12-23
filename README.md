@@ -26,6 +26,7 @@ Champs principaux :
 | `sprints[].start`, `end` | Facultatif : dates précises `AAAA-MM-JJ`, prioritaires sur `w0` / `w1` pour le planning et les échéances |
 | `sprints[].weight` | Facultatif : poids du sprint dans l'avancement global, en semaines (par défaut, sa durée) |
 | `sprints[].tasks[]` | `t` (intitulé) et `done` ; l'avancement en est déduit |
+| `sprints[].progress` | Facultatif : avancement fixé à la main, en % (0 à 100), prioritaire sur le calcul par les tâches |
 | `sprints[].validation` | `label`, `done`, `date` |
 | `sprints[].deliverables[]` | `label` et `url` (https) |
 | `sprints[].needs[]` | Ce qui est attendu du client |
