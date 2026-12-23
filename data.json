@@ -3,7 +3,7 @@
     "client": "Unchallenged",
     "title": "Identité de marque et site web",
     "startDate": "2026-12-14",
-    "updated": "2026-12-21",
+    "updated": "2026-12-23",
     "example": false
   },
   "events": [
@@ -87,7 +87,7 @@
       "tasks": [
         {
           "t": "Logo et ses déclinaisons",
-          "done": false
+          "done": true
         },
         {
           "t": "Couleurs, typographies, principes de composition",
@@ -103,7 +103,7 @@
         },
         {
           "t": "Mises en situation",
-          "done": false
+          "done": true
         }
       ],
       "deliverables": [
