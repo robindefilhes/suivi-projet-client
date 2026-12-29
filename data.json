@@ -3,7 +3,7 @@
     "client": "Unchallenged",
     "title": "Identité de marque et site web",
     "startDate": "2026-12-14",
-    "updated": "2026-12-23",
+    "updated": "2026-12-29",
     "example": false
   },
   "events": [
@@ -78,11 +78,11 @@
       "w1": 2,
       "start": "2026-12-17",
       "end": "2026-12-24",
-      "status": "current",
+      "status": "done",
       "validation": {
         "label": "Langage visuel",
-        "done": false,
-        "date": ""
+        "done": true,
+        "date": "2026-12-29"
       },
       "tasks": [
         {
@@ -196,6 +196,7 @@
       "w0": 4,
       "w1": 5,
       "status": "upcoming",
+      "progress": 15,
       "validation": {
         "label": "Réception du système de marque et des fichiers sources",
         "done": false,
